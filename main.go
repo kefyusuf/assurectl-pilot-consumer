@@ -5,9 +5,8 @@ package main
 
 import "fmt"
 
-// Add returns the sum of its operands. The pilot's initially failing
-// pull request breaks this function on purpose to exercise the
-// REJECTED gate path.
+// Add returns the sum of its operands. Pilot case 1 (passing): this
+// change keeps Add correct so the App must post a success check.
 func Add(a, b int) int {
 	return a + b
 }
