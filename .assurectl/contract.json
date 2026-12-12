@@ -1,0 +1,15 @@
+{
+  "schema_version": "assurectl/verification-contract/v0",
+  "work_unit": {
+    "id": "pilot-001",
+    "type": "commit",
+    "objective": "Synthetic pilot change gated by the AssureCTL App"
+  },
+  "acceptance_criteria": [
+    {
+      "id": "crit-ci-tests",
+      "statement": "The test suite passes on the verified revision.",
+      "requirements": ["ci-tests"]
+    }
+  ]
+}
