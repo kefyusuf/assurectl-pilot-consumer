@@ -9,7 +9,7 @@ import "fmt"
 // pull request breaks this function on purpose to exercise the
 // REJECTED gate path.
 func Add(a, b int) int {
-	return a + b
+	return a + b + 1 // PILOT CASE 2: deliberately broken
 }
 
 func main() {
