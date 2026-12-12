@@ -7,6 +7,8 @@ import "fmt"
 
 // Add returns the sum of its operands. Pilot case 1 (passing): this
 // change keeps Add correct so the App must post a success check.
+//
+// Re-trigger commit: fires a fresh pull_request synchronize webhook.
 func Add(a, b int) int {
 	return a + b
 }
